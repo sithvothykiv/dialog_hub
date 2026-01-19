@@ -1,0 +1,53 @@
+{
+  "app": {
+    "signingConfigs": [
+     /* {
+        "name": "default",
+        "type": "HarmonyOS",
+        "material": {
+          "certpath": "/Users/penll/.ohos/config/default_dialog_hub_-gSy8x4xpg8Rr7A39XrNEhTskt3IdSZK30HpFplFoHs=.cer",
+          "keyAlias": "debugKey",
+          "keyPassword": "0000001BE3F5FB53739F5A2E05737AE9508D781E0598600D438D05A3CD00119203326489C661F31D40AC95",
+          "profile": "/Users/penll/.ohos/config/default_dialog_hub_-gSy8x4xpg8Rr7A39XrNEhTskt3IdSZK30HpFplFoHs=.p7b",
+          "signAlg": "SHA256withECDSA",
+          "storeFile": "/Users/penll/.ohos/config/default_dialog_hub_-gSy8x4xpg8Rr7A39XrNEhTskt3IdSZK30HpFplFoHs=.p12",
+          "storePassword": "0000001B3FBBE08A2017F2B5A4D6DC9BE0F6B567AAE7748051EAFFE5947507F294FA16156126E5A40F401D"
+        }
+      }*/
+    ],
+    "products": [
+      {
+        "name": "default",
+        "signingConfig": "default",
+        "compatibleSdkVersion": "5.0.0(12)",
+        "runtimeOS": "HarmonyOS",
+      }
+    ],
+    "buildModeSet": [
+      {
+        "name": "debug",
+      },
+      {
+        "name": "release"
+      }
+    ]
+  },
+  "modules": [
+    {
+      "name": "entry",
+      "srcPath": "./entry",
+      "targets": [
+        {
+          "name": "default",
+          "applyToProducts": [
+            "default"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "library",
+      "srcPath": "./library"
+    }
+  ]
+}
