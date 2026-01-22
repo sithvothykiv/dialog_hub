@@ -46,8 +46,8 @@
       ]
     },
     {
-      "name": "library",
-      "srcPath": "./library"
+      "name": "custom_dialog",
+      "srcPath": "./custom_dialog"
     }
   ]
 }

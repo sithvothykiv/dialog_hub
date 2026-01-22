@@ -6,7 +6,7 @@
   "author": "",
   "license": "",
   "dependencies": {
-    "@pll/dialog_hub": "file:../library"
+    "@pll/dialog_hub": "file:../custom_dialog"
   }
 }
 

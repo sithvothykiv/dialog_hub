@@ -1,6 +1,6 @@
 {
   "module": {
-    "name": "library",
+    "name": "custom_dialog",
     "type": "har",
     "deviceTypes": [
       "default",
